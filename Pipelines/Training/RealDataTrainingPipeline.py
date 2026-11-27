@@ -37,5 +37,4 @@ class RealDataTrainingPipeline(BaseTrainingPipeline):
 
         base = os.path.basename(os.path.normpath(self._train_data_path))
         if base == BenchmarkType.TOFDSRDReal.name:
-            self.configurations.lr_scheduler['milestones'] = [22, 40, 52]
-            self.configurations.epochs = 60
+            self.configurations.lr_scheduler['milestones'] = [22, 60, 100, 135, 165, 185]

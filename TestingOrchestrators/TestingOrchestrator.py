@@ -98,9 +98,9 @@ class TestingOrchestrator:
     def ValidatorReal(data = BenchmarkType):
         print('Running ' + data.value + ', Real')
         validator = BaseValidator(
-            model=ModelType.POLAR, 
+            model=ModelType.POLAR_Real, 
             validation_helper=RealWorldValidationHelper(4), 
             benchmark_type=data
         )
-        validator.TestModel('./' + data.value, './StableWeights/NoConfmodel_states_POLAR_Real_RGBDDReal_Patch_448_Scale_1', 'last.pth', 449, 4)
+        validator.TestModel('./' + data.value, './model_states_POLAR_Real_TOFDSRDReal_Patch_448_Scale_1', 'epoch_105.pth', 449, 4)
         print('-'*33)
